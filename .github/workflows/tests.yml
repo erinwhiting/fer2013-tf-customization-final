@@ -1,21 +1,38 @@
-name: Tests
+#====================
+#TensorFlow Unit Tests
+#====================
+
+name: TensorFlow Unit Tests
 
 on:
   push:
+  pull_request:
 
 jobs:
   test:
-
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v5
 
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
+      - name: Set Up Python
+        uses: actions/setup-python@v6
         with:
-          python-version: "3.13"
+          python-version: "3.11"
 
-      - run: pip install -r requirements.txt
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install tensorflow numpy pytest
 
-      - run: pytest tests/
+      - name: Verify Project Files
+        run: |
+          pwd
+          ls -la
+          ls -la src
+          ls -la tests
+
+      - name: Run Unit Tests
+        run: |
+          python -m pytest tests/ -v
