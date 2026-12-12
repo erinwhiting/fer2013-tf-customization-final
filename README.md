@@ -95,6 +95,6 @@ See [Final report](report.md).
 
 ## Submission
 - Repository: [erinwhiting/fer2013-tf-customization-final](https://github.com/erinwhiting/fer2013-tf-customization-final)
-- Grading commit: 74ec523726e8e663c6b34f256e665aa82e79d5f9
+- Grading commit: b9a680f361bd8917018711a548b5aa0a690d8edb
 - Submission tag/release: `v1.0-submission` 
 - Repository visibility: Public
