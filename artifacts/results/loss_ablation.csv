@@ -1,0 +1,4 @@
+Loss Function,Best Validation Accuracy
+CrossEntropy,0.5036
+LabelSmoothing,0.5097
+FocalLoss,0.4814

@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Train Baseline",
+            "type": "python",
+            "request": "launch",
+            "program": "notebooks/FER2013_Final_Project.ipynb"
+        },
+        {
+            "name": "Train Custom",
+            "type": "python",
+            "request": "launch",
+            "program": "notebooks/FER2013_Final_Project.ipynb"
+        }
+    ]
+}

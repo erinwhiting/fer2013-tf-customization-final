@@ -1,0 +1,4 @@
+Architecture,Best Validation Accuracy,Parameters
+CNN,0.3114,28647
+CNN + Residual,0.3161,28648
+CNN + Residual + SE,0.2959,28810

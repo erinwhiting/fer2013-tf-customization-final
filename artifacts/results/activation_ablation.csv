@@ -1,0 +1,4 @@
+Activation,Best Validation Accuracy
+ReLU,0.2729
+Swish,0.2641
+HardSwish,0.2581

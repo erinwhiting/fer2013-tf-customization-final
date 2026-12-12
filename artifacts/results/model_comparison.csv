@@ -1,0 +1,6 @@
+Model,Test Accuracy,Macro F1,Top-5 Accuracy
+Baseline CNN,0.5389,0.4489,0.9748
+Augmented CNN,0.3026,0.2075,0.9283
+Transfer Frozen,0.5113,0.4223,0.9681
+Transfer Fine-Tuned,0.1585,0.0884,0.7288
+CustomNet,0.4019,0.2847,0.9478

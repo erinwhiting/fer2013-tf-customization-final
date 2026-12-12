@@ -1,0 +1,11 @@
+venv/
+.venc/
+data/
+logs/
+checkpoints/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
